@@ -1,0 +1,136 @@
+KPIS
+1-- Ventas totales de productos
+
+SELECT
+    SUM(f.quantity * f.unit_price * (1 - f.discount)) AS "TOTAL VENTAS PRODUCTO"
+FROM northwind_olap.fact_sales f
+WHERE f.order_date BETWEEN {{start_date}}::date AND {{end_date}}::date;
+
+
+
+2-- CANTIDAD TOTAL DE ORDENES
+
+SELECT
+    COUNT(DISTINCT f.order_id) AS "TOTAL ORDENES"
+FROM northwind_olap.fact_sales f
+WHERE f.order_date BETWEEN {{start_date}} AND {{end_date}};
+
+3-- TOTAL INGRESO PROMEDIO POR PEDIDO
+SELECT
+    SUM(f.quantity * f.unit_price * (1 - f.discount)) / COUNT(DISTINCT f.order_id) AS avg_ticket
+FROM northwind_olap.fact_sales f
+WHERE f.order_date BETWEEN {{start_date}} AND {{end_date}};
+
+--TENDENCIAS
+
+4-- TOTAL DE VENTAS ANUALES POR CATEGORIA --(TUVE QUE CAMBIAR ALGUNAS CONSULTAS PARA QUE TOME METABASE LOS FILTROS)
+SELECT
+    year AS "AÑOS",
+    SUM(quantity * unit_price * (1 - discount)) AS "VENTAS TOTALES"
+FROM (
+    SELECT
+        d.year AS year,
+        p.category_name,
+        f.quantity,
+        f.unit_price,
+        f.discount
+    FROM northwind_olap.fact_sales f
+    JOIN northwind_olap.dim_date d ON f.order_date = d.date_key
+    JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+    WHERE {{categoria}} IS NULL OR UPPER(p.category_name) LIKE UPPER(CONCAT('%', {{categoria}}, '%'))
+) AS filtered_sales
+GROUP BY year
+ORDER BY year
+
+5-- CANTIDAD DE ORDENES ANUALES POR CATEGORIA
+SELECT
+    year AS "AÑOS",
+    COUNT(DISTINCT filtered_orders.order_id) AS "CANTIDAD DE ORDENES"
+FROM (
+    SELECT
+        d.year AS year,
+        p.category_name,
+        f.quantity,
+        f.unit_price,
+        f.discount,
+		f.order_id
+    FROM northwind_olap.fact_sales f
+    JOIN northwind_olap.dim_date d ON f.order_date = d.date_key
+    JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+    WHERE ({{categoria}} IS NULL OR UPPER(p.category_name) LIKE UPPER(CONCAT('%', {{categoria}}, '%')))
+) AS filtered_orders
+GROUP BY year
+ORDER BY year;
+
+6-- VENTAS POR MES, POR AÑO/S Y POR CATEGORIA
+
+SELECT
+    month,
+	 SUM(filtered_sales.quantity * filtered_sales.unit_price * (1 - filtered_sales.discount)) AS total_sales
+
+    
+FROM (
+    SELECT
+        d.month AS month,
+        p.category_name,
+        f.quantity,
+        f.unit_price,
+        f.discount,
+        d.year AS year
+    FROM northwind_olap.fact_sales f
+    JOIN northwind_olap.dim_date d ON f.order_date = d.date_key
+    JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+    WHERE ({{categoria}} IS NULL OR UPPER(p.category_name) LIKE UPPER(CONCAT('%', {{categoria}}, '%')))
+		 [[ AND {{year}} ]] -- ESTO METABASE INTERPRETA COMO IS NULL OR = {{year}} para los filtros
+
+) AS filtered_sales
+GROUP BY month
+ORDER BY month;
+
+--RANKING
+7-- TOP 10 CLIENTES CON MAS MONTO VENDIDO
+SELECT
+    c.company_name AS CLIENTES,
+    SUM(f.quantity * f.unit_price * (1 - f.discount)) AS "VENTAS TOTALES"
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_customer c ON f.customer_id = c.customer_id
+GROUP BY c.company_name
+ORDER BY "VENTAS TOTALES" DESC
+LIMIT 10;
+
+8-- RANKING VENDEDORES POR VENTAS Y ORDENES MANEJADAS
+SELECT
+    e.first_name || ' ' || e.last_name AS "NOMBRE EMPLEADO",
+    SUM(f.quantity * f.unit_price * (1 - f.discount)) AS "VENTA TOTAL",
+    COUNT(DISTINCT f.order_id) AS "ORDENES ATENDIDAS"
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_employee e ON f.employee_id = e.employee_id
+GROUP BY "NOMBRE EMPLEADO"
+ORDER BY "VENTA TOTAL" DESC;
+
+
+9-- TOP 10 PRODUCTOS CON MAS MONTO VENDIDO
+SELECT
+    p.product_name AS "NOMBRE PRODUCTO",
+    SUM(f.quantity * f.unit_price * (1 - f.discount)) AS "MONTO TOTAL VENTAS"
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+GROUP BY "NOMBRE PRODUCTO"
+ORDER BY "MONTO TOTAL VENTAS" DESC
+LIMIT 10;
+
+--SEGMENTACION
+10-- MONTO VENDIDO TOTAL POR PAIS
+
+SELECT
+    CASE
+        WHEN c.country = 'USA' THEN 'United States'
+        WHEN c.country = 'UK' THEN 'United Kingdom'
+        ELSE c.country
+    END AS "PAIS",
+    SUM(f.total_amount) AS "MONTO TOTAL VENTAS"
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_customer c 
+    ON f.customer_id = c.customer_id
+GROUP BY 1
+ORDER BY "MONTO TOTAL VENTAS" DESC;

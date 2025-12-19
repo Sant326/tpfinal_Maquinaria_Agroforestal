@@ -1,0 +1,571 @@
+equipment_id,serial_number,model,year,customer_id,current_status,hours_worked,location_department,location_city
+1,PN201400001,Mammoth,2014,4,En reparación,54614,Paysandú,Quebracho
+2,PN201500002,Ergo,2015,4,En reparación,50645,Salto,Belén
+3,PN201500003,Elephant King,2015,4,Activo,50792,Treinta y Tres,Santa Clara de Olimar
+4,PN201700004,Scorpion,2017,4,Activo,39898,Cerro Largo,Melo
+5,PN201400005,Scorpion,2014,4,Activo,54039,Durazno,Durazno
+6,PN201500006,Scorpion,2015,4,Activo,49896,Durazno,La Paloma
+7,PN201500007,Elephant King,2015,4,Vendido,50379,Artigas,Tomás Gomensoro
+8,PN202100008,Mammoth,2021,4,Activo,20035,Rivera,Minas de Corrales
+9,PN202000009,Ergo,2020,4,Activo,25219,Artigas,Bella Unión
+10,PN202100010,Ergo,2021,4,Activo,19754,Rivera,Tranqueras
+11,PN202400011,Ergo,2024,4,Activo,4162,Treinta y Tres,Treinta y Tres
+12,PN201300012,Elephant King,2013,4,Activo,60408,Treinta y Tres,Vergara
+13,PN202000013,Ergo,2020,4,Activo,25240,Artigas,Artigas
+14,PN201500014,Ergo,2015,4,Vendido,49255,Durazno,Durazno
+15,PN201800015,Ergo,2018,4,Activo,34045,Salto,Belén
+16,PN201300016,Mammoth,2013,4,Activo,59221,Tacuarembó,Paso de los Toros
+17,PN201500017,Ergo,2015,4,Activo,49157,Artigas,Tomás Gomensoro
+18,PN201000018,Buffalo,2010,4,Activo,75527,Paysandú,Guichón
+19,PN202300019,Elephant King,2023,4,En reparación,9122,Río Negro,San Javier
+20,PN201300020,Ergo,2013,4,Activo,59325,Tacuarembó,Paso de los Toros
+21,PN201900021,Elephant King,2019,4,En reparación,30944,Paysandú,Paysandú
+22,PN202300022,Elephant King,2023,4,Activo,9601,Rivera,Tranqueras
+23,PN202000023,Elephant King,2020,4,Activo,25230,Río Negro,Young
+24,PN201500024,Elephant King,2015,4,Vendido,50672,Soriano,Mercedes
+25,PN201200025,Ergo,2012,4,Activo,65776,Artigas,Tomás Gomensoro
+26,PN202300026,Scorpion,2023,4,Activo,9538,Tacuarembó,Paso de los Toros
+27,PN201300027,Elephant King,2013,4,Vendido,59154,Rivera,Tranqueras
+28,PN202000028,Scorpion,2020,4,Activo,24206,Cerro Largo,Río Branco
+29,PN201100029,Ergo,2011,4,Activo,69088,Rivera,Minas de Corrales
+30,PN202100030,Ergo,2021,4,Activo,19055,Río Negro,San Javier
+31,PN202400031,Scorpion,2024,4,Activo,4900,Treinta y Tres,Santa Clara de Olimar
+32,PN202500032,Mammoth,2025,63,Activo,927,Durazno,La Paloma
+33,PN201100033,Elephant King,2011,63,Activo,70330,Treinta y Tres,Santa Clara de Olimar
+34,PN201600034,Elephant King,2016,63,Vendido,44842,Tacuarembó,San Gregorio
+35,PN201700035,Elephant King,2017,63,Vendido,39932,Río Negro,San Javier
+36,PN201000036,Scorpion,2010,63,Activo,75115,Salto,Salto
+37,PN202500037,Mammoth,2025,63,Activo,0,Rivera,Tranqueras
+38,PN202500038,Mammoth,2025,63,En reparación,965,Rivera,Minas de Corrales
+39,PN202100039,Mammoth,2021,63,Activo,19088,Cerro Largo,Melo
+40,PN202400040,Scorpion,2024,63,Activo,5167,Durazno,La Paloma
+41,PN202300041,Mammoth,2023,63,Activo,10948,Tacuarembó,Tacuarembó
+42,PN202300042,Ergo,2023,63,Vendido,9083,Salto,Salto
+43,PN201900043,Ergo,2019,63,Activo,29733,Salto,Belén
+44,PN201800044,Elephant King,2018,63,Activo,34695,Soriano,Mercedes
+45,PN201700045,Mammoth,2017,63,Activo,40857,Cerro Largo,Río Branco
+46,PN201000046,Elephant King,2010,63,En reparación,75314,Tacuarembó,San Gregorio
+47,PN201200047,Mammoth,2012,63,Activo,64126,Durazno,La Paloma
+48,PN201800048,Elephant King,2018,63,Activo,34681,Treinta y Tres,Treinta y Tres
+49,PN201600049,Buffalo,2016,63,Activo,44614,Durazno,La Paloma
+50,PN201500050,Elephant King,2015,63,En reparación,49657,Salto,Belén
+51,PN201500051,Ergo,2015,63,Vendido,49865,Cerro Largo,Melo
+52,PN201100052,Elephant King,2011,63,Vendido,70791,Cerro Largo,Fraile Muerto
+53,PN202100053,Scorpion,2021,63,Activo,20210,Soriano,Dolores
+54,PN202300054,Elephant King,2023,63,En reparación,10955,Treinta y Tres,Vergara
+55,PN201000055,Elephant King,2010,63,Activo,75262,Salto,Belén
+56,PN201500056,Ergo,2015,63,Activo,50089,Soriano,Cardona
+57,PN202300057,Ergo,2023,63,Activo,10809,Soriano,Dolores
+58,PN201900058,Scorpion,2019,63,Activo,30480,Río Negro,Young
+59,PN201000059,Ergo,2010,63,Activo,75064,Paysandú,Quebracho
+60,PN202400060,Ergo,2024,63,Activo,5946,Soriano,Dolores
+61,PN201800061,Ergo,2018,6,Activo,35437,Paysandú,Quebracho
+62,PN201600062,Ergo,2016,6,Activo,44200,Tacuarembó,San Gregorio
+63,PN201500063,Ergo,2015,6,Activo,49078,Durazno,La Paloma
+64,PN201400064,Ergo,2014,6,Activo,54559,Rivera,Tranqueras
+65,PN202400065,Ergo,2024,6,Activo,5234,Soriano,Mercedes
+66,PN202500066,Elephant King,2025,6,Activo,246,Salto,Salto
+67,PN201700067,Ergo,2017,6,Activo,39765,Tacuarembó,San Gregorio
+68,PN201300068,Scorpion,2013,6,Activo,59734,Durazno,La Paloma
+69,PN202000069,Mammoth,2020,6,Activo,25456,Paysandú,Quebracho
+70,PN201700070,Mammoth,2017,6,Activo,39537,Tacuarembó,Tacuarembó
+71,PN201500071,Scorpion,2015,6,En reparación,50156,Tacuarembó,Tacuarembó
+72,PN201200072,Mammoth,2012,6,Activo,65382,Cerro Largo,Melo
+73,PN202200073,Ergo,2022,6,Activo,15154,Tacuarembó,San Gregorio
+74,PN201400074,Ergo,2014,6,Activo,55129,Soriano,Dolores
+75,PN201400075,Elephant King,2014,6,Activo,54553,Salto,Salto
+76,PN201300076,Scorpion,2013,6,Activo,59609,Durazno,Durazno
+77,PN202000077,Elephant King,2020,6,Activo,24856,Río Negro,Young
+78,PN201100078,Scorpion,2011,6,Vendido,69177,Salto,Belén
+79,PN201600079,Scorpion,2016,6,Activo,45817,Salto,Constitución
+80,PN201400080,Scorpion,2014,6,Activo,55275,Rivera,Tranqueras
+81,PN202000081,Ergo,2020,6,Activo,25064,Tacuarembó,Paso de los Toros
+82,PN201700082,Elephant King,2017,6,Vendido,39332,Río Negro,San Javier
+83,PN202200083,Scorpion,2022,6,Activo,15019,Tacuarembó,San Gregorio
+84,PN201300084,Ergo,2013,6,Activo,60574,Cerro Largo,Río Branco
+85,PN201100085,Mammoth,2011,6,Activo,70086,Cerro Largo,Melo
+86,PN201500086,Mammoth,2015,6,Activo,50272,Treinta y Tres,Santa Clara de Olimar
+87,PN201300087,Mammoth,2013,6,Activo,59336,Salto,Constitución
+88,PN202200088,Ergo,2022,6,Vendido,15027,Tacuarembó,Tacuarembó
+89,PN201700089,Ergo,2017,6,Activo,40107,Cerro Largo,Río Branco
+90,PN202000090,Elephant King,2020,6,Activo,24357,Salto,Belén
+91,PN202000091,Elephant King,2020,6,Activo,24543,Treinta y Tres,Santa Clara de Olimar
+92,PN201000092,Mammoth,2010,6,Activo,75568,Salto,Belén
+93,PN201200093,Ergo,2012,6,Activo,65650,Artigas,Bella Unión
+94,PN202400094,Elephant King,2024,6,Activo,4807,Durazno,Sarandí del Yí
+95,PN201000095,Mammoth,2010,6,Activo,74170,Cerro Largo,Melo
+96,PN202000096,Ergo,2020,6,Activo,25847,Tacuarembó,Paso de los Toros
+97,PN201300097,Mammoth,2013,6,Activo,59978,Artigas,Artigas
+98,PN201800098,Mammoth,2018,6,Activo,34180,Treinta y Tres,Santa Clara de Olimar
+99,PN201600099,Ergo,2016,6,Activo,44291,Soriano,Mercedes
+100,PN201700100,Scorpion,2017,6,Activo,40405,Salto,Salto
+101,PN201500101,Scorpion,2015,55,Vendido,49630,Paysandú,Quebracho
+102,PN202500102,Elephant King,2025,55,Activo,725,Tacuarembó,San Gregorio
+103,PN201700103,Scorpion,2017,55,Activo,39192,Paysandú,Guichón
+104,PN201500104,Buffalo,2015,55,Activo,49314,Treinta y Tres,Vergara
+105,PN201700105,Elephant King,2017,55,Activo,39532,Durazno,La Paloma
+106,PN202300106,Scorpion,2023,55,Activo,9640,Durazno,Durazno
+107,PN201700107,Ergo,2017,55,Activo,40307,Durazno,Durazno
+108,PN201800108,Ergo,2018,55,Activo,35874,Río Negro,San Javier
+109,PN201400109,Ergo,2014,55,Activo,54607,Río Negro,San Javier
+110,PN201100110,Elephant King,2011,55,Activo,69244,Soriano,Cardona
+111,PN202500111,Mammoth,2025,55,Activo,0,Tacuarembó,San Gregorio
+112,PN201900112,Ergo,2019,55,Activo,29808,Salto,Constitución
+113,PN201800113,Elephant King,2018,55,Activo,34959,Rivera,Tranqueras
+114,PN202100114,Ergo,2021,55,En reparación,20403,Durazno,La Paloma
+115,PN202200115,Scorpion,2022,55,Activo,15376,Tacuarembó,Tacuarembó
+116,PN202500116,Ergo,2025,55,Activo,0,Cerro Largo,Melo
+117,PN201600117,Elephant King,2016,55,Activo,45879,Río Negro,Fray Bentos
+118,PN202200118,Elephant King,2022,55,Activo,14341,Cerro Largo,Fraile Muerto
+119,PN202400119,Mammoth,2024,55,Activo,4703,Paysandú,Guichón
+120,PN202500120,Ergo,2025,55,Activo,0,Artigas,Tomás Gomensoro
+121,PN201500121,Buffalo,2015,55,Activo,49087,Cerro Largo,Río Branco
+122,PN201900122,Ergo,2019,55,Activo,29358,Salto,Constitución
+123,PN202400123,Scorpion,2024,55,Activo,4719,Paysandú,Paysandú
+124,PN202300124,Elephant King,2023,55,Activo,10004,Artigas,Artigas
+125,PN201100125,Scorpion,2011,55,Activo,70597,Salto,Salto
+126,PN202000126,Ergo,2020,55,Activo,24202,Artigas,Bella Unión
+127,PN202000127,Scorpion,2020,55,Activo,25106,Soriano,Mercedes
+128,PN201600128,Ergo,2016,55,Activo,44898,Tacuarembó,Paso de los Toros
+129,PN202400129,Scorpion,2024,55,Activo,4157,Rivera,Rivera
+130,PN202000130,Ergo,2020,55,Activo,25086,Durazno,Sarandí del Yí
+131,PN201900131,Ergo,2019,55,Activo,30705,Artigas,Tomás Gomensoro
+132,PN201500132,Ergo,2015,55,Vendido,50212,Cerro Largo,Melo
+133,PN201200133,Elephant King,2012,55,Activo,65796,Treinta y Tres,Santa Clara de Olimar
+134,PN201600134,Ergo,2016,55,Activo,44907,Río Negro,Young
+135,PN201300135,Ergo,2013,45,Activo,59311,Cerro Largo,Fraile Muerto
+136,PN202300136,Ergo,2023,45,Activo,9802,Paysandú,Paysandú
+137,PN201500137,Elephant King,2015,45,Activo,50616,Soriano,Mercedes
+138,PN201700138,Elephant King,2017,45,En reparación,39467,Soriano,Mercedes
+139,PN201000139,Ergo,2010,45,Activo,75291,Tacuarembó,Paso de los Toros
+140,PN201600140,Elephant King,2016,45,Vendido,45066,Cerro Largo,Fraile Muerto
+141,PN202200141,Mammoth,2022,45,Activo,15593,Treinta y Tres,Vergara
+142,PN202100142,Elephant King,2021,45,Activo,19961,Río Negro,San Javier
+143,PN201100143,Elephant King,2011,45,En reparación,70786,Rivera,Tranqueras
+144,PN202300144,Mammoth,2023,45,En reparación,10876,Rivera,Minas de Corrales
+145,PN201200145,Mammoth,2012,45,Activo,64386,Treinta y Tres,Vergara
+146,PN202200146,Elephant King,2022,45,Activo,15100,Paysandú,Quebracho
+147,PN201000147,Ergo,2010,45,Activo,74572,Soriano,Cardona
+148,PN201500148,Elephant King,2015,45,Activo,50400,Soriano,Dolores
+149,PN202300149,Scorpion,2023,45,Activo,9765,Durazno,Sarandí del Yí
+150,PN201400150,Elephant King,2014,45,Activo,54267,Rivera,Minas de Corrales
+151,PN202200151,Scorpion,2022,45,En reparación,15894,Tacuarembó,Paso de los Toros
+152,PN201900152,Buffalo,2019,45,Activo,29477,Cerro Largo,Fraile Muerto
+153,PN201100153,Ergo,2011,45,Activo,70542,Soriano,Dolores
+154,PN201600154,Ergo,2016,45,Activo,45365,Cerro Largo,Melo
+155,PN201400155,Scorpion,2014,45,Activo,54808,Treinta y Tres,Treinta y Tres
+156,PN201300156,Scorpion,2013,45,Activo,59910,Cerro Largo,Río Branco
+157,PN201500157,Ergo,2015,45,Activo,50150,Cerro Largo,Melo
+158,PN201200158,Ergo,2012,45,Activo,65390,Tacuarembó,San Gregorio
+159,PN201000159,Mammoth,2010,45,Activo,74817,Soriano,Mercedes
+160,PN201200160,Elephant King,2012,45,Activo,64993,Rivera,Tranqueras
+161,PN201400161,Elephant King,2014,45,Activo,55418,Soriano,Dolores
+162,PN201700162,Ergo,2017,45,Activo,39685,Artigas,Tomás Gomensoro
+163,PN201700163,Elephant King,2017,45,Activo,40569,Paysandú,Paysandú
+164,PN202100164,Scorpion,2021,45,Activo,20721,Durazno,La Paloma
+165,PN201600165,Elephant King,2016,45,Vendido,45310,Río Negro,Young
+166,PN202300166,Ergo,2023,45,Vendido,10777,Salto,Belén
+167,PN201100167,Elephant King,2011,45,Activo,70151,Salto,Constitución
+168,PN202100168,Mammoth,2021,45,Activo,19639,Cerro Largo,Fraile Muerto
+169,PN202000169,Ergo,2020,45,Activo,24933,Cerro Largo,Melo
+170,PN201800170,Scorpion,2018,23,Activo,35993,Treinta y Tres,Vergara
+171,PN201900171,Mammoth,2019,23,Activo,30006,Paysandú,Paysandú
+172,PN201100172,Ergo,2011,23,Activo,69557,Salto,Belén
+173,PN201200173,Elephant King,2012,23,Activo,65789,Río Negro,Young
+174,PN202400174,Scorpion,2024,23,Activo,4839,Soriano,Mercedes
+175,PN201100175,Elephant King,2011,23,Activo,69890,Cerro Largo,Melo
+176,PN201800176,Mammoth,2018,23,En reparación,35660,Artigas,Tomás Gomensoro
+177,PN201100177,Scorpion,2011,23,Activo,70019,Río Negro,Fray Bentos
+178,PN202000178,Scorpion,2020,23,Activo,25099,Soriano,Mercedes
+179,PN201200179,Ergo,2012,23,Vendido,64908,Paysandú,Guichón
+180,PN201200180,Elephant King,2012,23,Activo,65858,Cerro Largo,Río Branco
+181,PN202300181,Elephant King,2023,23,Activo,9948,Cerro Largo,Melo
+182,PN201100182,Scorpion,2011,23,En reparación,70108,Tacuarembó,Tacuarembó
+183,PN201700183,Scorpion,2017,23,Activo,40648,Durazno,Durazno
+184,PN201700184,Scorpion,2017,23,Activo,39159,Cerro Largo,Melo
+185,PN201300185,Elephant King,2013,23,Activo,59443,Salto,Salto
+186,PN202400186,Ergo,2024,23,Activo,4113,Tacuarembó,San Gregorio
+187,PN201400187,Scorpion,2014,23,Activo,54407,Paysandú,Paysandú
+188,PN201600188,Elephant King,2016,23,Activo,44990,Paysandú,Paysandú
+189,PN201200189,Mammoth,2012,23,Activo,65737,Durazno,Durazno
+190,PN201000190,Scorpion,2010,30,Activo,74344,Paysandú,Guichón
+191,PN201800191,Scorpion,2018,30,Activo,34550,Tacuarembó,Paso de los Toros
+192,PN201500192,Ergo,2015,30,Activo,50321,Río Negro,Young
+193,PN201900193,Buffalo,2019,30,Activo,29622,Cerro Largo,Melo
+194,PN201500194,Elephant King,2015,30,Activo,49707,Cerro Largo,Río Branco
+195,PN201700195,Elephant King,2017,30,Activo,40964,Río Negro,San Javier
+196,PN201300196,Scorpion,2013,30,Activo,60374,Cerro Largo,Río Branco
+197,PN201300197,Elephant King,2013,30,En reparación,60105,Rivera,Minas de Corrales
+198,PN201000198,Ergo,2010,30,Activo,74352,Soriano,Dolores
+199,PN201300199,Mammoth,2013,30,Activo,59428,Salto,Belén
+200,PN202500200,Ergo,2025,30,Activo,212,Durazno,Durazno
+201,PN201000201,Elephant King,2010,30,En reparación,75129,Artigas,Tomás Gomensoro
+202,PN201100202,Scorpion,2011,30,Activo,69825,Paysandú,Guichón
+203,PN202500203,Buffalo,2025,30,Activo,0,Artigas,Tomás Gomensoro
+204,PN202000204,Ergo,2020,30,Activo,24345,Soriano,Mercedes
+205,PN202100205,Ergo,2021,30,Vendido,20791,Paysandú,Guichón
+206,PN201700206,Scorpion,2017,44,Activo,40102,Cerro Largo,Melo
+207,PN201700207,Scorpion,2017,44,Activo,39845,Artigas,Artigas
+208,PN201300208,Ergo,2013,44,Activo,60962,Paysandú,Paysandú
+209,PN201600209,Buffalo,2016,44,Activo,44797,Tacuarembó,Paso de los Toros
+210,PN201800210,Buffalo,2018,44,Activo,34480,Rivera,Tranqueras
+211,PN201800211,Buffalo,2018,44,Vendido,35135,Cerro Largo,Fraile Muerto
+212,PN201700212,Ergo,2017,44,Activo,40815,Cerro Largo,Río Branco
+213,PN201700213,Scorpion,2017,44,En reparación,39970,Río Negro,San Javier
+214,PN202000214,Elephant King,2020,44,Activo,24316,Tacuarembó,San Gregorio
+215,PN201400215,Scorpion,2014,44,Vendido,55457,Salto,Salto
+216,PN201300216,Ergo,2013,44,Activo,60333,Salto,Belén
+217,PN201100217,Elephant King,2011,44,Activo,70378,Treinta y Tres,Treinta y Tres
+218,PN201900218,Scorpion,2019,44,Activo,30969,Tacuarembó,San Gregorio
+219,PN202500219,Elephant King,2025,44,Activo,0,Paysandú,Paysandú
+220,PN202000220,Elephant King,2020,44,Activo,25426,Salto,Constitución
+221,PN201300221,Mammoth,2013,44,Activo,60836,Durazno,Durazno
+222,PN201400222,Scorpion,2014,44,Activo,54466,Salto,Belén
+223,PN201900223,Ergo,2019,44,En reparación,29203,Cerro Largo,Río Branco
+224,PN201600224,Ergo,2016,44,Activo,45093,Soriano,Dolores
+225,PN201600225,Mammoth,2016,15,Activo,44530,Paysandú,Quebracho
+226,PN201300226,Elephant King,2013,15,Activo,60550,Artigas,Bella Unión
+227,PN201000227,Scorpion,2010,15,Activo,75934,Paysandú,Guichón
+228,PN201200228,Elephant King,2012,15,Activo,65000,Paysandú,Quebracho
+229,PN201500229,Ergo,2015,15,Activo,50061,Tacuarembó,San Gregorio
+230,PN202500230,Mammoth,2025,15,En reparación,38,Rivera,Tranqueras
+231,PN201400231,Elephant King,2014,15,Activo,55866,Treinta y Tres,Vergara
+232,PN201000232,Mammoth,2010,15,Activo,74261,Rivera,Tranqueras
+233,PN201800233,Ergo,2018,15,Activo,35523,Rivera,Rivera
+234,PN201600234,Elephant King,2016,15,Vendido,45987,Cerro Largo,Río Branco
+235,PN202400235,Elephant King,2024,15,Activo,5951,Río Negro,Young
+236,PN202300236,Elephant King,2023,15,Vendido,10578,Tacuarembó,Tacuarembó
+237,PN201600237,Scorpion,2016,15,Activo,45416,Paysandú,Paysandú
+238,PN202400238,Buffalo,2024,15,Activo,5606,Salto,Belén
+239,PN201300239,Elephant King,2013,15,Activo,59245,Treinta y Tres,Treinta y Tres
+240,PN202000240,Ergo,2020,15,Vendido,25640,Treinta y Tres,Treinta y Tres
+241,PN201900241,Ergo,2019,15,Activo,29694,Cerro Largo,Melo
+242,PN201800242,Elephant King,2018,15,Activo,35104,Cerro Largo,Río Branco
+243,PN201100243,Mammoth,2011,12,Activo,69757,Durazno,Durazno
+244,PN201900244,Mammoth,2019,12,Activo,30713,Tacuarembó,Paso de los Toros
+245,PN201300245,Ergo,2013,12,Activo,60175,Durazno,Durazno
+246,PN201000246,Ergo,2010,12,Activo,75468,Soriano,Dolores
+247,PN201300247,Mammoth,2013,12,Activo,60839,Paysandú,Guichón
+248,PN202000248,Scorpion,2020,12,Vendido,24653,Paysandú,Paysandú
+249,PN201300249,Mammoth,2013,12,En reparación,60214,Paysandú,Paysandú
+250,PN201800250,Scorpion,2018,12,Activo,34134,Cerro Largo,Río Branco
+251,PN202200251,Elephant King,2022,12,Activo,14488,Treinta y Tres,Santa Clara de Olimar
+252,PN201100252,Elephant King,2011,12,En reparación,70454,Río Negro,Fray Bentos
+253,PN201200253,Scorpion,2012,12,Vendido,65610,Río Negro,Fray Bentos
+254,PN202300254,Mammoth,2023,12,En reparación,9515,Paysandú,Paysandú
+255,PN202100255,Scorpion,2021,12,Activo,20344,Artigas,Bella Unión
+256,PN202200256,Ergo,2022,12,Activo,14448,Soriano,Cardona
+257,PN201400257,Mammoth,2014,12,Activo,54912,Cerro Largo,Melo
+258,PN201300258,Ergo,2013,12,Activo,60842,Tacuarembó,Tacuarembó
+259,PN202100259,Ergo,2021,12,Activo,20899,Rivera,Tranqueras
+260,PN201700260,Elephant King,2017,12,Activo,39818,Treinta y Tres,Vergara
+261,PN201200261,Elephant King,2012,12,Activo,64019,Artigas,Bella Unión
+262,PN202300262,Elephant King,2023,10,Vendido,9989,Soriano,Mercedes
+263,PN201200263,Mammoth,2012,10,Activo,65751,Salto,Salto
+264,PN201800264,Mammoth,2018,10,Activo,35951,Durazno,Durazno
+265,PN201700265,Buffalo,2017,10,Vendido,40054,Durazno,Sarandí del Yí
+266,PN201200266,Ergo,2012,10,Activo,64121,Cerro Largo,Río Branco
+267,PN201000267,Mammoth,2010,10,Activo,74678,Salto,Salto
+268,PN202500268,Scorpion,2025,10,Activo,0,Treinta y Tres,Vergara
+269,PN201900269,Mammoth,2019,10,Vendido,29393,Paysandú,Quebracho
+270,PN201800270,Ergo,2018,10,En reparación,34746,Durazno,Sarandí del Yí
+271,PN201500271,Ergo,2015,10,Activo,49332,Durazno,La Paloma
+272,PN201600272,Ergo,2016,65,Activo,44227,Soriano,Mercedes
+273,PN202200273,Mammoth,2022,65,Activo,15227,Durazno,Sarandí del Yí
+274,PN201100274,Mammoth,2011,65,Activo,69932,Cerro Largo,Melo
+275,PN202100275,Elephant King,2021,65,Activo,19986,Rivera,Rivera
+276,PN201700276,Elephant King,2017,65,Vendido,40066,Soriano,Cardona
+277,PN201100277,Mammoth,2011,65,Activo,70380,Artigas,Artigas
+278,PN201300278,Mammoth,2013,65,Activo,59863,Salto,Belén
+279,PN201800279,Scorpion,2018,65,Activo,34026,Treinta y Tres,Vergara
+280,PN201500280,Elephant King,2015,65,Activo,49957,Soriano,Cardona
+281,PN202500281,Scorpion,2025,65,Activo,0,Río Negro,Fray Bentos
+282,PN202300282,Mammoth,2023,65,Vendido,9169,Río Negro,Young
+283,PN202400283,Scorpion,2024,65,Activo,4675,Salto,Salto
+284,PN202100284,Scorpion,2021,65,Activo,19686,Cerro Largo,Melo
+285,PN201700285,Mammoth,2017,65,Activo,40084,Soriano,Mercedes
+286,PN201000286,Buffalo,2010,65,Activo,74874,Tacuarembó,Paso de los Toros
+287,PN201600287,Mammoth,2016,65,En reparación,45626,Cerro Largo,Fraile Muerto
+288,PN201500288,Ergo,2015,65,Activo,50519,Durazno,La Paloma
+289,PN201000289,Scorpion,2010,65,Activo,74397,Durazno,Sarandí del Yí
+290,PN201400290,Scorpion,2014,65,Activo,54407,Paysandú,Quebracho
+291,PN202000291,Elephant King,2020,29,Activo,24726,Rivera,Rivera
+292,PN201500292,Ergo,2015,29,Activo,49211,Treinta y Tres,Santa Clara de Olimar
+293,PN201100293,Scorpion,2011,29,Vendido,69467,Soriano,Mercedes
+294,PN201600294,Mammoth,2016,29,Activo,44193,Salto,Belén
+295,PN201500295,Elephant King,2015,29,Activo,49807,Paysandú,Quebracho
+296,PN202300296,Ergo,2023,29,Activo,9418,Río Negro,San Javier
+297,PN201100297,Scorpion,2011,29,En reparación,69720,Salto,Belén
+298,PN202100298,Ergo,2021,29,Activo,19716,Paysandú,Paysandú
+299,PN201600299,Ergo,2016,29,Activo,45409,Rivera,Minas de Corrales
+300,PN201800300,Ergo,2018,29,Vendido,34789,Río Negro,Young
+301,PN201300301,Mammoth,2013,29,Activo,59819,Río Negro,San Javier
+302,PN202300302,Elephant King,2023,29,Activo,10704,Soriano,Cardona
+303,PN202300303,Buffalo,2023,29,Activo,9710,Paysandú,Quebracho
+304,PN201400304,Mammoth,2014,29,Activo,55075,Río Negro,Fray Bentos
+305,PN201300305,Elephant King,2013,29,Activo,60347,Artigas,Tomás Gomensoro
+306,PN201500306,Ergo,2015,29,Activo,50721,Cerro Largo,Fraile Muerto
+307,PN202100307,Scorpion,2021,29,En reparación,20386,Tacuarembó,Paso de los Toros
+308,PN201200308,Scorpion,2012,14,Vendido,65755,Treinta y Tres,Treinta y Tres
+309,PN201800309,Mammoth,2018,14,En reparación,35520,Río Negro,San Javier
+310,PN202200310,Ergo,2022,14,En reparación,15266,Soriano,Cardona
+311,PN201000311,Scorpion,2010,14,Activo,75087,Tacuarembó,San Gregorio
+312,PN201500312,Ergo,2015,14,Activo,50416,Soriano,Dolores
+313,PN202400313,Mammoth,2024,14,Activo,5376,Salto,Belén
+314,PN201700314,Mammoth,2017,14,En reparación,40086,Artigas,Bella Unión
+315,PN201600315,Ergo,2016,14,Activo,44522,Tacuarembó,San Gregorio
+316,PN202300316,Ergo,2023,14,Activo,9389,Treinta y Tres,Santa Clara de Olimar
+317,PN201000317,Elephant King,2010,14,Activo,74937,Artigas,Tomás Gomensoro
+318,PN202200318,Elephant King,2022,14,Activo,15713,Paysandú,Paysandú
+319,PN201700319,Elephant King,2017,14,Activo,40836,Salto,Salto
+320,PN201700320,Ergo,2017,14,Activo,40653,Rivera,Minas de Corrales
+321,PN201800321,Scorpion,2018,14,Activo,35633,Tacuarembó,San Gregorio
+322,PN201400322,Elephant King,2014,14,Activo,55839,Artigas,Tomás Gomensoro
+323,PN201100323,Ergo,2011,70,Activo,69242,Rivera,Tranqueras
+324,PN201800324,Mammoth,2018,70,Activo,35390,Paysandú,Guichón
+325,PN201600325,Elephant King,2016,70,Vendido,44281,Cerro Largo,Fraile Muerto
+326,PN202500326,Elephant King,2025,70,Activo,412,Paysandú,Paysandú
+327,PN202400327,Elephant King,2024,70,Activo,4320,Durazno,La Paloma
+328,PN202000328,Ergo,2020,70,Activo,24614,Artigas,Artigas
+329,PN201800329,Elephant King,2018,70,Activo,35487,Rivera,Tranqueras
+330,PN201800330,Ergo,2018,70,En reparación,34271,Soriano,Cardona
+331,PN201900331,Elephant King,2019,70,Activo,30783,Rivera,Minas de Corrales
+332,PN202300332,Ergo,2023,70,Activo,10296,Cerro Largo,Fraile Muerto
+333,PN202300333,Elephant King,2023,70,Activo,10203,Paysandú,Quebracho
+334,PN201500334,Scorpion,2015,70,Activo,49456,Rivera,Rivera
+335,PN201100335,Ergo,2011,70,Activo,69429,Durazno,Sarandí del Yí
+336,PN202300336,Buffalo,2023,70,Activo,9377,Cerro Largo,Río Branco
+337,PN201100337,Elephant King,2011,70,Vendido,70408,Cerro Largo,Fraile Muerto
+338,PN202400338,Ergo,2024,70,Activo,5251,Tacuarembó,San Gregorio
+339,PN201600339,Mammoth,2016,70,En reparación,45079,Treinta y Tres,Santa Clara de Olimar
+340,PN202400340,Ergo,2024,13,Activo,5015,Cerro Largo,Melo
+341,PN201500341,Mammoth,2015,13,Activo,50151,Cerro Largo,Melo
+342,PN202300342,Mammoth,2023,13,Activo,10458,Río Negro,Young
+343,PN202200343,Elephant King,2022,13,Activo,14250,Salto,Constitución
+344,PN201100344,Ergo,2011,13,Activo,70118,Rivera,Minas de Corrales
+345,PN202400345,Mammoth,2024,13,En reparación,4827,Soriano,Mercedes
+346,PN201200346,Elephant King,2012,13,En reparación,65050,Artigas,Tomás Gomensoro
+347,PN202000347,Buffalo,2020,13,Activo,25264,Rivera,Minas de Corrales
+348,PN202300348,Elephant King,2023,13,Vendido,10762,Salto,Belén
+349,PN202100349,Ergo,2021,13,Activo,20079,Cerro Largo,Melo
+350,PN201800350,Mammoth,2018,18,Activo,35756,Treinta y Tres,Treinta y Tres
+351,PN201800351,Ergo,2018,18,En reparación,34102,Salto,Constitución
+352,PN202100352,Ergo,2021,18,Activo,19205,Durazno,La Paloma
+353,PN202000353,Elephant King,2020,18,Activo,25042,Rivera,Rivera
+354,PN201100354,Scorpion,2011,18,Activo,69992,Durazno,La Paloma
+355,PN201700355,Ergo,2017,18,Activo,39299,Salto,Belén
+356,PN202200356,Scorpion,2022,18,Activo,15341,Durazno,Durazno
+357,PN201800357,Elephant King,2018,18,Activo,34563,Cerro Largo,Río Branco
+358,PN201500358,Mammoth,2015,18,Activo,50461,Paysandú,Guichón
+359,PN201800359,Ergo,2018,18,En reparación,35779,Durazno,La Paloma
+360,PN202000360,Elephant King,2020,18,Activo,25770,Salto,Belén
+361,PN201900361,Mammoth,2019,18,En reparación,30626,Soriano,Cardona
+362,PN202400362,Ergo,2024,18,Activo,5961,Soriano,Dolores
+363,PN201100363,Ergo,2011,18,En reparación,70038,Cerro Largo,Melo
+364,PN201900364,Elephant King,2019,35,Activo,30994,Artigas,Bella Unión
+365,PN202200365,Ergo,2022,35,Vendido,15360,Soriano,Cardona
+366,PN202300366,Elephant King,2023,35,Activo,10781,Rivera,Minas de Corrales
+367,PN201800367,Ergo,2018,35,Activo,35643,Durazno,Durazno
+368,PN202200368,Elephant King,2022,35,Activo,15271,Rivera,Minas de Corrales
+369,PN202300369,Mammoth,2023,35,Activo,9183,Río Negro,Fray Bentos
+370,PN202200370,Ergo,2022,35,En reparación,15305,Durazno,Sarandí del Yí
+371,PN202200371,Ergo,2022,35,Activo,15815,Rivera,Tranqueras
+372,PN201300372,Elephant King,2013,35,Activo,60777,Tacuarembó,San Gregorio
+373,PN201500373,Scorpion,2015,35,Activo,50859,Artigas,Artigas
+374,PN202000374,Ergo,2020,35,Activo,25256,Salto,Salto
+375,PN202300375,Ergo,2023,22,Activo,10919,Tacuarembó,San Gregorio
+376,PN201900376,Ergo,2019,22,Activo,30274,Artigas,Tomás Gomensoro
+377,PN202200377,Elephant King,2022,22,Activo,14834,Durazno,Durazno
+378,PN202500378,Ergo,2025,22,Vendido,0,Río Negro,Young
+379,PN201100379,Mammoth,2011,22,Activo,69237,Soriano,Cardona
+380,PN202200380,Elephant King,2022,22,Activo,14837,Río Negro,Fray Bentos
+381,PN201400381,Elephant King,2014,22,Activo,54390,Artigas,Bella Unión
+382,PN201400382,Ergo,2014,22,Vendido,55382,Soriano,Dolores
+383,PN202300383,Elephant King,2023,22,Vendido,10500,Durazno,La Paloma
+384,PN201700384,Ergo,2017,22,Activo,39620,Soriano,Dolores
+385,PN202000385,Elephant King,2020,22,Activo,25276,Soriano,Dolores
+386,PN201200386,Ergo,2012,22,Activo,65437,Treinta y Tres,Treinta y Tres
+387,PN202300387,Elephant King,2023,22,Activo,10535,Salto,Salto
+388,PN201400388,Ergo,2014,22,En reparación,54144,Artigas,Tomás Gomensoro
+389,PN202200389,Ergo,2022,22,Activo,14552,Paysandú,Paysandú
+390,PN202000390,Mammoth,2020,22,Activo,25357,Durazno,Durazno
+391,PN201500391,Elephant King,2015,22,Vendido,50092,Artigas,Artigas
+392,PN202300392,Elephant King,2023,22,Activo,10518,Río Negro,Fray Bentos
+393,PN201900393,Ergo,2019,22,Activo,29072,Cerro Largo,Melo
+394,PN202100394,Mammoth,2021,27,Activo,19047,Cerro Largo,Fraile Muerto
+395,PN202000395,Ergo,2020,27,Vendido,25536,Treinta y Tres,Treinta y Tres
+396,PN202300396,Elephant King,2023,27,Activo,9673,Cerro Largo,Fraile Muerto
+397,PN201500397,Elephant King,2015,27,Activo,50931,Treinta y Tres,Vergara
+398,PN201400398,Elephant King,2014,27,Activo,54563,Tacuarembó,Tacuarembó
+399,PN201600399,Elephant King,2016,27,Activo,45226,Cerro Largo,Melo
+400,PN201500400,Mammoth,2015,27,Activo,50421,Rivera,Rivera
+401,PN201300401,Ergo,2013,27,Activo,59429,Cerro Largo,Fraile Muerto
+402,PN201600402,Ergo,2016,27,Activo,44093,Salto,Constitución
+403,PN202200403,Scorpion,2022,27,Activo,14111,Salto,Constitución
+404,PN202400404,Mammoth,2024,27,Activo,5986,Tacuarembó,Paso de los Toros
+405,PN202100405,Mammoth,2021,27,Activo,19732,Durazno,La Paloma
+406,PN201200406,Elephant King,2012,27,Vendido,65429,Río Negro,Young
+407,PN202200407,Ergo,2022,27,En reparación,14929,Treinta y Tres,Santa Clara de Olimar
+408,PN201900408,Scorpion,2019,27,Activo,29909,Durazno,Sarandí del Yí
+409,PN201800409,Ergo,2018,27,Vendido,34681,Soriano,Cardona
+410,PN201700410,Ergo,2017,27,Activo,40882,Soriano,Mercedes
+411,PN201600411,Ergo,2016,27,Activo,45983,Treinta y Tres,Treinta y Tres
+412,PN202300412,Scorpion,2023,54,Activo,10348,Paysandú,Quebracho
+413,PN201700413,Ergo,2017,34,Activo,40956,Cerro Largo,Melo
+414,PN201100414,Elephant King,2011,34,Activo,70364,Rivera,Minas de Corrales
+415,PN201100415,Mammoth,2011,7,Activo,69885,Salto,Salto
+416,PN202300416,Ergo,2023,7,En reparación,9245,Paysandú,Paysandú
+417,PN201100417,Mammoth,2011,7,Activo,69201,Rivera,Rivera
+418,PN201100418,Mammoth,2011,7,Activo,69845,Soriano,Dolores
+419,PN201300419,Ergo,2013,7,Activo,60804,Artigas,Artigas
+420,PN201500420,Scorpion,2015,8,Activo,49315,Salto,Constitución
+421,PN202200421,Mammoth,2022,38,Activo,15394,Soriano,Dolores
+422,PN201300422,Scorpion,2013,38,Activo,60481,Tacuarembó,San Gregorio
+423,PN201300423,Ergo,2013,38,Activo,60841,Soriano,Dolores
+424,PN201000424,Buffalo,2010,38,Activo,74173,Soriano,Mercedes
+425,PN201200425,Elephant King,2012,48,Activo,65803,Tacuarembó,Tacuarembó
+426,PN201800426,Mammoth,2018,48,Activo,35197,Durazno,Sarandí del Yí
+427,PN201300427,Ergo,2013,48,Activo,60141,Artigas,Artigas
+428,PN202500428,Elephant King,2025,48,Activo,219,Artigas,Artigas
+429,PN202400429,Mammoth,2024,40,Activo,5501,Artigas,Artigas
+430,PN201100430,Mammoth,2011,40,Activo,70287,Durazno,Durazno
+431,PN202400431,Mammoth,2024,40,Activo,5681,Cerro Largo,Melo
+432,PN201300432,Ergo,2013,40,Activo,59416,Durazno,Sarandí del Yí
+433,PN201200433,Mammoth,2012,46,Activo,65242,Paysandú,Quebracho
+434,PN201400434,Elephant King,2014,46,Activo,54573,Rivera,Rivera
+435,PN202000435,Ergo,2020,73,Activo,24720,Artigas,Artigas
+436,PN201400436,Ergo,2014,71,Activo,54307,Río Negro,San Javier
+437,PN202300437,Scorpion,2023,36,Activo,10653,Soriano,Cardona
+438,PN201000438,Elephant King,2010,53,Activo,74419,Soriano,Cardona
+439,PN201200439,Ergo,2012,47,Activo,64562,Tacuarembó,Paso de los Toros
+440,PN202500440,Scorpion,2025,47,Activo,16,Durazno,Sarandí del Yí
+441,PN202300441,Scorpion,2023,47,Activo,9517,Treinta y Tres,Vergara
+442,PN201100442,Mammoth,2011,47,Activo,70722,Cerro Largo,Fraile Muerto
+443,PN201100443,Scorpion,2011,66,Activo,70035,Salto,Belén
+444,PN202000444,Ergo,2020,66,Activo,25447,Cerro Largo,Melo
+445,PN201100445,Ergo,2011,56,Activo,70700,Soriano,Cardona
+446,PN201400446,Mammoth,2014,75,Activo,55472,Durazno,Sarandí del Yí
+447,PN201100447,Ergo,2011,75,Activo,69214,Río Negro,Young
+448,PN202100448,Scorpion,2021,75,Activo,20375,Paysandú,Paysandú
+449,PN202300449,Mammoth,2023,75,Activo,9174,Salto,Salto
+450,PN202500450,Mammoth,2025,72,Activo,145,Paysandú,Quebracho
+451,PN201400451,Scorpion,2014,72,Activo,55505,Cerro Largo,Fraile Muerto
+452,PN201900452,Scorpion,2019,72,En reparación,30229,Río Negro,Young
+453,PN201400453,Mammoth,2014,78,Activo,54282,Durazno,Sarandí del Yí
+454,PN202300454,Mammoth,2023,49,Activo,9249,Salto,Constitución
+455,PN202200455,Elephant King,2022,62,Activo,14020,Salto,Constitución
+456,PN202300456,Elephant King,2023,62,Activo,10511,Paysandú,Paysandú
+457,PN201200457,Ergo,2012,62,Activo,65071,Artigas,Tomás Gomensoro
+458,PN202200458,Ergo,2022,62,Activo,15721,Río Negro,San Javier
+459,PN201000459,Ergo,2010,31,Vendido,75438,Salto,Salto
+460,PN202400460,Scorpion,2024,31,Activo,4841,Paysandú,Guichón
+461,PN202300461,Elephant King,2023,31,En reparación,9599,Treinta y Tres,Santa Clara de Olimar
+462,PN201200462,Ergo,2012,31,Activo,64529,Paysandú,Guichón
+463,PN202300463,Mammoth,2023,57,Activo,10460,Rivera,Minas de Corrales
+464,PN201900464,Mammoth,2019,57,Activo,29554,Artigas,Bella Unión
+465,PN201000465,Mammoth,2010,24,Activo,75052,Salto,Salto
+466,PN202000466,Ergo,2020,24,Activo,24300,Tacuarembó,Tacuarembó
+467,PN201000467,Ergo,2010,24,Activo,74163,Tacuarembó,San Gregorio
+468,PN202400468,Scorpion,2024,21,Activo,4297,Cerro Largo,Fraile Muerto
+469,PN202500469,Elephant King,2025,21,En reparación,611,Paysandú,Guichón
+470,PN201600470,Elephant King,2016,68,Activo,44976,Salto,Constitución
+471,PN201200471,Scorpion,2012,39,Activo,65734,Soriano,Mercedes
+472,PN202400472,Ergo,2024,39,En reparación,4212,Paysandú,Guichón
+473,PN202500473,Ergo,2025,39,Activo,560,Artigas,Bella Unión
+474,PN202300474,Elephant King,2023,39,Activo,9381,Río Negro,Fray Bentos
+475,PN202000475,Scorpion,2020,69,Activo,24162,Salto,Constitución
+476,PN202500476,Elephant King,2025,69,Activo,898,Cerro Largo,Melo
+477,PN201700477,Ergo,2017,69,Activo,40019,Durazno,Sarandí del Yí
+478,PN201700478,Ergo,2017,9,Activo,39067,Rivera,Minas de Corrales
+479,PN201700479,Elephant King,2017,9,Activo,40754,Artigas,Tomás Gomensoro
+480,PN202400480,Ergo,2024,9,En reparación,4210,Cerro Largo,Fraile Muerto
+481,PN202300481,Elephant King,2023,42,Activo,10899,Paysandú,Paysandú
+482,PN201500482,Elephant King,2015,42,Activo,50438,Soriano,Dolores
+483,PN201700483,Scorpion,2017,42,Vendido,39014,Rivera,Rivera
+484,PN201700484,Scorpion,2017,42,Activo,39388,Artigas,Bella Unión
+485,PN201200485,Elephant King,2012,80,Activo,64031,Soriano,Dolores
+486,PN201200486,Scorpion,2012,80,Activo,65822,Tacuarembó,San Gregorio
+487,PN202000487,Ergo,2020,80,Activo,24450,Cerro Largo,Fraile Muerto
+488,PN201000488,Elephant King,2010,59,Activo,74654,Treinta y Tres,Vergara
+489,PN202400489,Scorpion,2024,59,En reparación,4531,Salto,Salto
+490,PN202000490,Elephant King,2020,59,Activo,24185,Salto,Constitución
+491,PN202000491,Ergo,2020,59,Activo,24137,Río Negro,Fray Bentos
+492,PN202500492,Ergo,2025,11,Activo,0,Cerro Largo,Fraile Muerto
+493,PN202000493,Mammoth,2020,11,Activo,25474,Treinta y Tres,Santa Clara de Olimar
+494,PN201300494,Elephant King,2013,11,Activo,59834,Artigas,Bella Unión
+495,PN201100495,Ergo,2011,1,Activo,70516,Soriano,Mercedes
+496,PN201200496,Ergo,2012,1,Activo,65255,Treinta y Tres,Treinta y Tres
+497,PN202500497,Ergo,2025,1,En reparación,0,Artigas,Artigas
+498,PN201200498,Elephant King,2012,1,Activo,65312,Tacuarembó,Paso de los Toros
+499,PN202100499,Mammoth,2021,1,En reparación,19619,Río Negro,San Javier
+500,PN201000500,Ergo,2010,19,Activo,75746,Artigas,Tomás Gomensoro
+501,PN202200501,Mammoth,2022,19,Activo,15566,Cerro Largo,Río Branco
+502,PN202000502,Elephant King,2020,77,Activo,24933,Soriano,Cardona
+503,PN201200503,Ergo,2012,43,Activo,64242,Soriano,Dolores
+504,PN202400504,Mammoth,2024,43,Activo,4265,Artigas,Tomás Gomensoro
+505,PN201800505,Scorpion,2018,28,Activo,34225,Rivera,Minas de Corrales
+506,PN202000506,Scorpion,2020,33,Activo,25080,Río Negro,Fray Bentos
+507,PN202000507,Scorpion,2020,33,Activo,24205,Tacuarembó,Tacuarembó
+508,PN201200508,Ergo,2012,33,Activo,64292,Río Negro,San Javier
+509,PN201700509,Elephant King,2017,33,Activo,39971,Soriano,Cardona
+510,PN201100510,Scorpion,2011,33,En reparación,70578,Treinta y Tres,Vergara
+511,PN201900511,Ergo,2019,79,Activo,29159,Durazno,Sarandí del Yí
+512,PN201000512,Ergo,2010,79,Activo,75607,Soriano,Dolores
+513,PN202500513,Ergo,2025,3,Activo,0,Tacuarembó,Paso de los Toros
+514,PN201500514,Scorpion,2015,60,Activo,50654,Río Negro,San Javier
+515,PN202200515,Mammoth,2022,17,Activo,14711,Río Negro,San Javier
+516,PN201500516,Ergo,2015,17,Activo,49467,Paysandú,Guichón
+517,PN201200517,Mammoth,2012,17,Activo,65472,Paysandú,Quebracho
+518,PN202300518,Mammoth,2023,17,Activo,10808,Treinta y Tres,Santa Clara de Olimar
+519,PN201300519,Elephant King,2013,17,Activo,59076,Cerro Largo,Río Branco
+520,PN202400520,Scorpion,2024,26,Activo,5621,Cerro Largo,Río Branco
+521,PN201400521,Mammoth,2014,26,Activo,54674,Río Negro,Young
+522,PN201900522,Ergo,2019,2,Activo,30114,Paysandú,Paysandú
+523,PN202300523,Scorpion,2023,2,Activo,10055,Paysandú,Guichón
+524,PN202100524,Elephant King,2021,32,Activo,19294,Tacuarembó,San Gregorio
+525,PN201500525,Ergo,2015,32,Activo,50622,Artigas,Tomás Gomensoro
+526,PN201500526,Mammoth,2015,32,Activo,49487,Artigas,Artigas
+527,PN202000527,Elephant King,2020,61,Activo,24465,Salto,Belén
+528,PN201800528,Elephant King,2018,61,Activo,34896,Paysandú,Paysandú
+529,PN201600529,Scorpion,2016,61,Activo,45870,Artigas,Bella Unión
+530,PN201900530,Ergo,2019,61,Activo,30434,Paysandú,Guichón
+531,PN201100531,Ergo,2011,16,Activo,69294,Durazno,La Paloma
+532,PN201200532,Buffalo,2012,16,En reparación,65783,Cerro Largo,Melo
+533,PN202100533,Ergo,2021,16,En reparación,19582,Paysandú,Quebracho
+534,PN202500534,Elephant King,2025,16,Activo,646,Salto,Salto
+535,PN201000535,Scorpion,2010,20,Activo,74700,Soriano,Mercedes
+536,PN202000536,Elephant King,2020,20,Activo,24436,Rivera,Tranqueras
+537,PN202300537,Buffalo,2023,20,Vendido,10900,Cerro Largo,Fraile Muerto
+538,PN202200538,Elephant King,2022,74,Activo,14768,Soriano,Mercedes
+539,PN202500539,Ergo,2025,64,Activo,0,Río Negro,Fray Bentos
+540,PN201400540,Elephant King,2014,67,En reparación,55524,Paysandú,Guichón
+541,PN202400541,Ergo,2024,67,Activo,4378,Artigas,Artigas
+542,PN202500542,Scorpion,2025,51,Activo,889,Treinta y Tres,Vergara
+543,PN201200543,Ergo,2012,51,Activo,64501,Soriano,Cardona
+544,PN201500544,Scorpion,2015,50,Activo,49485,Cerro Largo,Río Branco
+545,PN201300545,Scorpion,2013,25,Activo,60732,Soriano,Cardona
+546,PN202200546,Elephant King,2022,25,Vendido,14497,Río Negro,Young
+547,PN201800547,Buffalo,2018,25,Vendido,35909,Rivera,Tranqueras
+548,PN202400548,Ergo,2024,25,Vendido,4644,Rivera,Rivera
+549,PN201400549,Ergo,2014,25,Activo,55953,Salto,Salto
+550,PN201300550,Ergo,2013,41,Activo,60699,Soriano,Mercedes
+551,PN202200551,Ergo,2022,52,Activo,14307,Soriano,Cardona
+552,PN202400552,Mammoth,2024,52,Activo,4939,Cerro Largo,Río Branco
+553,PN202400553,Ergo,2024,52,Activo,5411,Salto,Belén
+554,PN202400554,Scorpion,2024,37,Activo,4087,Rivera,Tranqueras
+555,PN201800555,Scorpion,2018,37,Activo,35567,Artigas,Bella Unión
+556,PN202100556,Scorpion,2021,37,Activo,20687,Artigas,Bella Unión
+557,PN202400557,Scorpion,2024,37,Activo,5978,Treinta y Tres,Vergara
+558,PN201000558,Elephant King,2010,58,Activo,74842,Artigas,Tomás Gomensoro
+559,PN201500559,Mammoth,2015,58,Activo,49792,Salto,Belén
+560,PN201600560,Mammoth,2016,58,Activo,44446,Salto,Salto
+561,PN201800561,Elephant King,2018,58,Activo,35990,Soriano,Mercedes
+562,PN201200562,Mammoth,2012,58,Vendido,64805,Treinta y Tres,Santa Clara de Olimar
+563,PN202200563,Ergo,2022,5,Activo,15215,Tacuarembó,Tacuarembó
+564,PN202100564,Mammoth,2021,5,Activo,19272,Paysandú,Paysandú
+565,PN202500565,Elephant King,2025,5,Activo,0,Salto,Salto
+566,PN202100566,Ergo,2021,5,Activo,20032,Artigas,Artigas
+567,PN201100567,Ergo,2011,5,Activo,69983,Durazno,La Paloma
+568,PN201800568,Mammoth,2018,76,Activo,35523,Cerro Largo,Río Branco
+569,PN201700569,Scorpion,2017,76,Activo,39633,Salto,Salto
+570,PN202500570,Mammoth,2025,76,Vendido,0,Cerro Largo,Río Branco

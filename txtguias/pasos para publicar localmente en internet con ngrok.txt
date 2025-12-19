@@ -1,0 +1,22 @@
+primero ir al enlace 
+https://www.jasoft.org/Blog/post/tutorial-ngrok-como-publicar-en-internet-cualquier-pagina-o-aplicacion-web-que-tengas-en-tu-equipo-local
+
+lo primero que hay que hacer es una vez descargado e instalado ngrok en Windows
+es configurar la variable de entorno para acceder de cualquier lugar
+
+con este comando es simple 
+setx path "%path%;C:\Program Files\ngrok\"
+
+luego ejecutar
+ngrok authtoken 36AKxQRSPMHoFCLSciXrWDRDfJL_6tMGo5ro5S5AYegyH9dpp
+
+que me genera un archivo ngrok.yml en la ubicación c:users¨/Appdata/Local/ngrok.yml
+
+una vez hecho esto solo nos queda exponer el puerto que queremos donde corre nuestra app
+en mi caso 3200
+seria con el comando:
+
+ngrok http 3200  y leugo vamos al enlace:
+
+https://bimestrial-kaysen-noncompositely.ngrok-free.dev
+

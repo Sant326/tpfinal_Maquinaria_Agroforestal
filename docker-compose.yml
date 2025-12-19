@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  postgres-db:
+    image: postgres:16
+    container_name: my_postgres_bootcamp
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+    networks:
+      - postgres_network
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: my_pgadmin_bootcamp
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: adminpassword
+    ports:
+      - "8081:80"
+    volumes:
+      - ./pgadmin_data:/var/lib/pgadmin
+    networks:
+      - postgres_network
+
+  metabase-app:
+    image: metabase/metabase
+    container_name: my_metabase_bootcamp
+    restart: unless-stopped
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_DBNAME: postgres
+      MB_DB_PORT: 5432
+      MB_DB_USER: myuser
+      MB_DB_PASS: mypassword
+      MB_DB_HOST: postgres-db
+    networks:
+      - postgres_network
+    depends_on:
+      - postgres-db
+    volumes:
+      - metabase_data:/metabase-data
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx-metabase-proxy
+    restart: unless-stopped
+    ports:
+      - "3200:80"
+    volumes:
+      # ← CLAVE: Reemplaza default.conf COMPLETAMENTE
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - postgres_network
+    depends_on:
+      - metabase-app
+
+volumes:
+  pgdata:
+  pgadmin_data:
+  metabase_data:
+
+networks:
+  postgres_network:
+    driver: bridge

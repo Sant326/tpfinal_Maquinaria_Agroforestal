@@ -1,0 +1,81 @@
+customer_id,customer_number,customer_name,creation_date,department,city,address,phone,email,status
+1,CL00001,Los Pinos Hermanos,2012-12-27,Montevide0,Montevideo,Ruta 2 Km 34,+598 80 605971,CONTACTO@LOSPINOSHERMANOS.COM.UY,Activo
+2,CL00002,Don Juan & Cía.,2021-03-10,Río Negro,Young,Ruta 6 Km 193,+598 31 428763,contacto@donjuanca.com.uy,Activo
+3,CL00003,San José & Cía.,2014-04-26,Soriano,Cardona,Ruta 11 Km 107,+598 17 584083,contacto@sanjosca.com.uy,Activo
+4,CL00004,Los Pinos & Cía.,2010-09-21,Cerro Largo,Fraile Muerto,Ruta 11 Km 1,+598 37 373306,contacto@lospinosca.com.uy,Activo
+5,CL00005,El Ombú Hermanos,2024-06-15,Rivera,Tranqueras,Ruta 65 Km 170,+598 47 425856,contacto@elombhermanos.com.uy,Activo
+6,CL00006,Forestal Hermanos,2019-06-20,Cerro Largo,Melo,Ruta 75 Km 23,+598 30 869900,contacto@forestalhermanos.com.uy,Activo
+7,CL00007,La Calandria Hermanos,2011-10-16,Paysandu,Guichón,Ruta 39 Km 130,+598 45 310115,contacto@lacalandriahermanos.com.uy,Activo
+8,CL00008,Santa María Ltda.,2022-11-28,Montevide0,Montevideo,Ruta 52 Km 52,+598 71 823138,contacto@santamaraltda.com.uy,Activo
+9,CL00009,Celulosa & Cía.,2016-07-07,Paysandu,Paysandú,Ruta 56 Km 89,+598 65 266934,contacto@celulosaca.com.uy,Activo
+10,CL00010,Eucaliptos Hermanos,2017-09-20,Montevideo,Montevideo,Ruta 8 Km 14,+598 21 623404,contacto@eucaliptoshermanos.com.uy,Activo
+11,CL00011,El Ombú Ltda.,2014-12-27,Montevideo,Montevideo,Ruta 97 Km 44,+598 92 973170,contacto@elombltda.com.uy,Activo
+12,CL00012,San José Ltda.,2017-11-17,Canelones,Canelones,Ruta 5 Km 50,+598 73 505399,contacto@sanjosltda.com.uy,Activo
+13,CL00013,La Calandria & Cía.,2021-11-11,Durazno,Sarandí del Yi,Ruta 79 Km 134,+598 81 681205,contacto@lacalandriaca.com.uy,Activo
+14,CL00014,San José S.R.L.,2021-09-02,Paysandú,Quebracho,Ruta 99 Km 113,+598 60 568967,,Activo
+15,CL00015,Maderas S.R.L.,2014-03-16,Río Negro,San Javier,Ruta 62 Km 103,,contacto@maderassrl.com.uy,Activo
+16,CL00016,Celulosa S.A.,2019-05-25,Tacuarembó,Tacuarembó,Ruta 55 Km 176,+598 49 907591,contacto@celulosasa.com.uy,Activo
+17,CL00017,El Roble Ltda.,2010-01-11,Treinta y Tres,Santa Clara,Ruta 85 Km 72,+598 87 946446,contacto@elrobleltda.com.uy,Activo
+18,CL00018,Maderas Ltda.,2022-05-03,Montevideo,Montevideo,Ruta 17 Km 112,+598 88 582174,contacto@maderasltda.com.uy,Activo
+19,CL00019,Los Pinos S.A.,2012-02-06,Soriano,Dolores,Ruta 24 Km 129,+598 98 372899,contacto@lospinossa.com.uy,Activo
+20,CL00020,Los Pinos Hermanos,2010-04-12,Paysandú,Quebracho,Ruta 44 Km 125,+598 13 177645,contacto@lospinoshermanos.com.uy,Activo
+21,CL00021,San José S.R.L.,2010-10-20,Cerro Largo,Fraile Muerto,,+598 56 787256,contacto@sanjossrl.com.uy,Activo
+22,CL00022,Santa María Ltda.,2018-11-05,Paysandú,Paysandú,Ruta 95 Km 88,,contacto@santamaraltda.com.uy,Activo
+23,CL00023,Maderas S.R.L.,2010-08-24,Rivera,Vichadero,Ruta 69 Km 136,+598 38 896810,contacto@maderassrl.com.uy,Activo
+24,CL00024,Eucaliptos & Cía.,2021-09-15,Canelones,Canelones,Ruta 44 Km 50,+598 47 837464,contacto@eucaliptosca.com.uy,Activo
+25,CL00025,La Calandria S.R.L.,2021-10-25,Soriano,Mercedes,Ruta 46 Km 14,+598 73 523580,contacto@lacalandriasrl.com.uy,Activo
+26,CL00026,Agroforestal & Cía.,2022-01-17,Canelones,Santa Lucía,Ruta 33 Km 16,+598 27 781890,contacto@agroforestalca.com.uy,Activo
+27,CL00027,Maderas S.A.,2020-08-20,Paysandú,Paysandú,Ruta 54 Km 88,+598 97 838218,CONTACTO@MADERASSA.COM.UY,Activo
+28,CL00028,Forestal S.R.L.,2020-03-03,Durazno,Sarandí del Yi,Ruta 89 Km 1,+598 50 330183,contacto@forestalsrl.com.uy,Activo
+29,CL00029,Bosques S.A.,2024-09-25,Canelones,Las Piedras,Ruta 99 Km 70,+598 98 879181,contacto@bosquessa.com.uy,Activo
+30,CL00030,Pinos S.R.L.,2017-07-10,Colonia,Colonia del Sacramento,Ruta 67 Km 155,,contacto@pinossrl.com.uy,Activo
+31,CL00031,El Ombú Hermanos,2021-07-14,Montevideo,Montevideo,Ruta 51 Km 185,+598 16 437222,contacto@elombhermanos.com.uy,Activo
+32,CL00032,San José S.R.L.,2011-03-07,Soriano,Dolores,Ruta 23 Km 124,+598 19 115643,contacto@sanjossrl.com.uy,Activo
+33,CL00033,Forestal Ltda.,2022-05-04,Canelones,Pando,,+598 52 483563,CONTACTO@FORESTALLTDA.COM.UY,Activo
+34,CL00034,Don Juan Ltda.,2016-01-16,Treinta y Tres,Vergara,Ruta 8 Km 159,+598 76 391288,contacto@donjuanltda.com.uy,Activo
+35,CL00035,Pinos S.R.L.,2016-01-01,Rivera,Tranqueras,Ruta 6 Km 84,+598 20 257228,contacto@pinossrl.com.uy,Activo
+36,CL00036,Maderas & Cía.,2020-08-21,Treinta y Tres,Vergara,Ruta 78 Km 135,+598 36 790247,contacto@maderasca.com.uy,Activo
+37,CL00037,Pinos & Cía.,2021-04-14,Rivera,Vichadero,Ruta 79 Km 163,+598 22 563252,contacto@pinosca.com.uy,Activo
+38,CL00038,San José & Cía.,2014-10-24,Río Negro,Young,Ruta 31 Km 113,+598 47 238525,contacto@sanjosca.com.uy,Activo
+39,CL00039,Eucaliptos Ltda.,2017-02-25,Tacuarembó,Paso de los Toros,Ruta 57 Km 36,+598 37 497076,contacto@eucaliptosltda.com.uy,Activo
+40,CL00040,San José S.A.,2010-11-03,Montevideo,Montevideo,Ruta 9 Km 183,+598 21 183652,contacto@sanjossa.com.uy,Activo
+41,CL00041,Bosques S.A.,2021-08-09,Río Negro,San Javier,Ruta 60 Km 35,+598 40 679338,contacto@bosquessa.com.uy,Activo
+42,CL00042,San José & Cía.,2022-04-09,Paysandú,Quebracho,Ruta 17 Km 67,+598 48 316237,,Activo
+43,CL00043,Bosques Hermanos,2012-07-14,Cerro Largo,Fraile Muerto,Ruta 17 Km 60,+598 58 215330,contacto@bosqueshermanos.com.uy,Activo
+44,CL00044,San José Ltda.,2019-06-14,Colonia,Carmelo,Ruta 45 Km 58,+598 56 227238,contacto@sanjosltda.com.uy,Activo
+45,CL00045,El Ombú Hermanos,2015-12-24,Tacuarembó,Tacuarembó,Ruta 24 Km 47,+598 67 721476,contacto@elombhermanos.com.uy,Activo
+46,CL00046,Eucaliptos & Cía.,2019-08-02,Rivera,Tranqueras,Ruta 5 Km 160,+598 82 822135,contacto@eucaliptosca.com.uy,Activo
+47,CL00047,Don Juan Hermanos,2022-10-14,Río Negro,Fray Bentos,,+598 50 109249,contacto@donjuanhermanos.com.uy,Activo
+48,CL00048,Bosques Ltda.,2016-05-12,Rivera,Tranqueras,Ruta 77 Km 173,+598 49 146010,contacto@bosquesltda.com.uy,Activo
+49,CL00049,Bosques Hermanos,2015-01-19,Canelones,Pando,Ruta 89 Km 89,+598 68 698811,contacto@bosqueshermanos.com.uy,Activo
+50,CL00050,Santa María Ltda.,2018-10-02,Cerro Largo,Río Branco,Ruta 31 Km 128,+598 48 899712,contacto@santamaraltda.com.uy,Activo
+51,CL00051,San José & Cía.,2021-08-28,Tacuarembó,Tacuarembó,Ruta 43 Km 177,,contacto@sanjosca.com.uy,Activo
+52,CL00052,Maderas S.R.L.,2014-05-06,Tacuarembó,San Gregorio,Ruta 68 Km 143,+598 65 180145,contacto@maderassrl.com.uy,Activo
+53,CL00053,Bosques S.R.L.,2024-12-14,Rocha,Rocha,Ruta 44 Km 103,+598 61 346076,contacto@bosquessrl.com.uy,Activo
+54,CL00054,Agroforestal S.R.L.,2010-03-19,Tacuarembó,San Gregorio,Ruta 54 Km 80,+598 45 542950,contacto@agroforestalsrl.com.uy,Activo
+55,CL00055,Celulosa Ltda.,2013-02-14,Tacuarembó,Paso de los Toros,Ruta 14 Km 7,+598 56 627419,contacto@celulosaltda.com.uy,Activo
+56,CL00056,Pinos Hermanos,2012-12-02,Durazno,Durazno,Ruta 40 Km 20,+598 75 423600,contacto@pinoshermanos.com.uy,Activo
+57,CL00057,Celulosa & Cía.,2018-08-24,Rivera,Rivera,Ruta 95 Km 197,+598 92 839463,contacto@celulosaca.com.uy,Activo
+58,CL00058,Pinos S.A.,2024-02-25,Durazno,Durazno,Ruta 72 Km 138,+598 17 516419,contacto@pinossa.com.uy,Activo
+59,CL00059,El Ombú & Cía.,2019-08-11,Río Negro,San Javier,Ruta 82 Km 150,+598 12 159356,contacto@elombca.com.uy,Activo
+60,CL00060,San José Hermanos,2011-12-09,Río Negro,San Javier,Ruta 82 Km 19,+598 62 975786,contacto@sanjoshermanos.com.uy,Activo
+61,CL00061,San José Ltda.,2020-04-19,Río Negro,Young,Ruta 40 Km 8,+598 50 298857,contacto@sanjosltda.com.uy,Activo
+62,CL00062,La Calandria & Cía.,2010-02-03,Montevideo,Montevideo,Ruta 98 Km 24,+598 92 115877,contacto@lacalandriaca.com.uy,Activo
+63,CL00063,Bosques S.R.L.,2024-01-03,Cerro Largo,Fraile Muerto,Ruta 18 Km 166,+598 69 700940,contacto@bosquessrl.com.uy,Activo
+64,CL00064,Santa María S.R.L.,2014-07-25,Montevideo,Montevideo,Ruta 40 Km 39,+598 55 913948,contacto@santamarasrl.com.uy,Activo
+65,CL00065,Forestal S.R.L.,2016-04-20,Canelones,Las Piedras,Ruta 21 Km 117,+598 38 436778,contacto@forestalsrl.com.uy,Activo
+66,CL00066,Bosques & Cía.,2019-11-15,Montevideo,Montevideo,Ruta 23 Km 180,+598 61 995602,contacto@bosquesca.com.uy,Activo
+67,CL00067,Celulosa Hermanos,2020-12-02,Río Negro,San Javier,Ruta 70 Km 94,+598 41 208672,  contacto@celulosahermanos.com.uy  ,Activo
+68,CL00068,Don Juan S.R.L.,2016-09-21,Canelones,Canelones,Ruta 17 Km 60,+598 53 666926,contacto@donjuansrl.com.uy,Activo
+69,CL00069,El Ombú Ltda.,2012-11-26,Paysandú,Paysandú,Ruta 92 Km 147,+598 96 969305,contacto@elombltda.com.uy,Activo
+70,CL00070,Forestal S.R.L.,2011-05-09,Rivera,Tranqueras,Ruta 98 Km 88,+598 35 685164,contacto@forestalsrl.com.uy,Activo
+71,CL00071,Celulosa & Cía.,2010-04-18,Tacuarembó,Paso de los Toros,Ruta 5 Km 84,+598 57 378133,contacto@celulosaca.com.uy,Activo
+72,CL00072,Bosques S.A.,2023-04-01,Rivera,Rivera,Ruta 27 Km 91,+598 43 135964,contacto@bosquessa.com.uy,Activo
+73,CL00073,La Calandria S.A.,2010-12-23,Tacuarembó,San Gregorio,Ruta 2 Km 102,+598 70 372188,contacto@lacalandriasa.com.uy,Activo
+74,CL00074,Pinos Ltda.,2018-03-01,Paysandú,Paysandú,Ruta 34 Km 101,+598 73 655077,contacto@pinosltda.com.uy,Activo
+75,CL00075,Agroforestal & Cía.,2013-10-12,Paysandú,Quebracho,Ruta 26 Km 125,+598 34 258590,contacto@agroforestalca.com.uy,Activo
+76,CL00076,Celulosa S.R.L.,2014-10-07,Paysandú,Quebracho,Ruta 78 Km 99,+598 74 869678,contacto@celulosasrl.com.uy,Activo
+77,CL00077,El Ombú S.A.,2022-04-10,Tacuarembó,Tacuarembó,Ruta 44 Km 59,+598 92 445947,contacto@elombsa.com.uy,Inactivo
+78,CL00078,Pinos & Cía.,2022-03-03,Flores,Ismael Cortinas,Ruta 80 Km 47,+598 26 290196,  contacto@pinosca.com.uy  ,Inactivo
+79,CL00079,Forestal Hermanos,2012-09-06,Tacuarembó,Tacuarembó,Ruta 79 Km 9,,contacto@forestalhermanos.com.uy,Inactivo
+80,CL00080,Forestal S.A.,2011-02-28,Rivera,Rivera,Ruta 61 Km 148,+598 86 961602,contacto@forestalsa.com.uy,Inactivo

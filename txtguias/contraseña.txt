@@ -1,0 +1,2 @@
+usuario pruebas: admin@example.com
+contraseña: pOOqaAoVLiN0KU
